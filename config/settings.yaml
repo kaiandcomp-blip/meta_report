@@ -1,0 +1,18 @@
+# Meta Ads API 설정
+meta:
+  app_id: "YOUR_APP_ID"
+  app_secret: "YOUR_APP_SECRET"
+  access_token: "YOUR_ACCESS_TOKEN"
+  ad_account_id: "act_YOUR_ACCOUNT_ID"
+
+# 리포트 설정
+report:
+  currency: "KRW"
+  timezone: "Asia/Seoul"
+  weekly_day: "monday"     # 주간 리포트 생성 요일
+  monthly_day: 1           # 월간 리포트 생성일
+
+# 출력 설정
+output:
+  pdf_dir: "output"
+  dashboard_port: 8501
